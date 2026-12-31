@@ -7,17 +7,19 @@ import Footer from "../Sections/Footer"
 import Projects from "../Sections/Projects"
 import ThisSection from '../Sections/ThisSection'
 import Navbar from '../Components/Navbar'
+import PassCityCaseStudy from "../Sections/PasscityCaseStudy";
 
 const HomePage = () => {
   return (
     <>
-    <ThisSection />
+    {/* <ThisSection /> */}
     {/* <Navbar /> */}
     <Hero />
     <TechnicalProficiency />
     <Projects />
     <About />
     <ContactMe />
+    {/* <PassCityCaseStudy/> */}
     <Footer />
     </>
   )
